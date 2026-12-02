@@ -331,6 +331,49 @@ export default function ContactPage() {
 
             {/* Contact Info Sidebar */}
             <div className="contact-info-section lg:col-span-2 space-y-6 opacity-0">
+              {/* Business details */}
+              <div className="glass-card rounded-2xl border border-white/[0.06] p-8">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center">
+                    <svg
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.5"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="text-accent"
+                    >
+                      <rect x="3" y="7" width="18" height="14" rx="2" />
+                      <path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2" />
+                    </svg>
+                  </div>
+                  <h3 className="text-base font-semibold text-text-heading">
+                    Business Details
+                  </h3>
+                </div>
+                <div className="space-y-4">
+                  <div>
+                    <p className="text-xs text-text-muted mb-0.5">Business Full Name</p>
+                    <p className="text-sm text-text-primary">HKD TECH LLP</p>
+                  </div>
+                  <a href="mailto:denillalan@zeneats.co.in" className="block group">
+                    <p className="text-xs text-text-muted mb-0.5">Email ID</p>
+                    <p className="text-sm text-text-primary group-hover:text-accent transition-colors">
+                      denillalan@zeneats.co.in
+                    </p>
+                  </a>
+                  <a href="tel:+917506039333" className="block group">
+                    <p className="text-xs text-text-muted mb-0.5">Mobile Number</p>
+                    <p className="text-sm text-text-primary group-hover:text-accent transition-colors">
+                      +91 75060 39333
+                    </p>
+                  </a>
+                </div>
+              </div>
+
               {/* Email contacts */}
               <div className="glass-card rounded-2xl border border-white/[0.06] p-8">
                 <div className="flex items-center gap-3 mb-6">
