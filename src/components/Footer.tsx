@@ -74,6 +74,28 @@ export default function Footer() {
             </a>
             <div className="mt-2 space-y-2">
               <div>
+                <p className="text-xs text-text-primary/40">Business Full Name</p>
+                <p className="text-sm text-text-primary/60">HKD TECH LLP</p>
+              </div>
+              <div>
+                <p className="text-xs text-text-primary/40">Email ID</p>
+                <a
+                  href="mailto:denillalan@zeneats.co.in"
+                  className="text-sm text-text-primary/60 hover:text-accent transition-colors"
+                >
+                  denillalan@zeneats.co.in
+                </a>
+              </div>
+              <div>
+                <p className="text-xs text-text-primary/40">Mobile Number</p>
+                <a
+                  href="tel:+917506039333"
+                  className="text-sm text-text-primary/60 hover:text-accent transition-colors"
+                >
+                  +91 75060 39333
+                </a>
+              </div>
+              <div>
                 <p className="text-xs text-text-primary/40">Registered Address</p>
                 <p className="text-sm text-text-primary/60 leading-relaxed">
                   1602 Lodha
